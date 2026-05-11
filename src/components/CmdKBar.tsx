@@ -3,7 +3,7 @@ import { useCmdK } from '../App'
 import { useNavigate } from 'react-router-dom'
 import { useState, useEffect, useRef } from 'react'
 import {
-  Home, Compass, Hammer, Lock, Stethoscope,
+  Home, Compass, Hammer, Lock, Headphones, Stethoscope,
   Scale, TrendingUp, Building, Toolbox, ArrowRight,
 } from 'lucide-react'
 
@@ -12,6 +12,7 @@ const commands = [
   { icon: Compass, label: 'The Nexus', path: '/nexus', category: 'Navigation' },
   { icon: Hammer, label: 'The Forge', path: '/forge', category: 'Navigation' },
   { icon: Lock, label: 'The Vault', path: '/vault', category: 'Navigation' },
+  { icon: Headphones, label: 'Audio Lab', path: '/audio', category: 'Tools' },
   { icon: Stethoscope, label: 'Medical Wing', path: '/medical', category: 'Wings' },
   { icon: Scale, label: 'Legal Wing', path: '/legal', category: 'Wings' },
   { icon: TrendingUp, label: 'Finance Wing', path: '/finance', category: 'Wings' },

@@ -12,6 +12,7 @@ import MedicalWing from './pages/MedicalWing'
 import FinanceWing from './pages/FinanceWing'
 import InfrastructureWing from './pages/InfrastructureWing'
 import UtilityBox from './pages/UtilityBox'
+import AudioLab from './pages/AudioLab'
 import NotFound from './pages/NotFound'
 import { useIsMobile } from './hooks/use-mobile'
 
@@ -74,6 +75,7 @@ export default function App() {
               <Route path="/finance" element={<FinanceWing />} />
               <Route path="/infrastructure" element={<InfrastructureWing />} />
               <Route path="/utility" element={<UtilityBox />} />
+              <Route path="/audio" element={<AudioLab />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </AnimatePresence>
